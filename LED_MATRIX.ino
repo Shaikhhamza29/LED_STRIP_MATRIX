@@ -11,7 +11,7 @@
 // ------------------------
 const char* ssid = "Philomath-4G";
 const char* password = "Philomath@1234";
-
+//
 // ------------------------
 // Web Server & WebSocket
 // ------------------------
